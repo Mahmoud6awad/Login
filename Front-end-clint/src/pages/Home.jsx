@@ -1,16 +1,18 @@
-import React from 'react'
-
-import Navber from '../componants/Navbar.jsx'
-import Header from '../componants/Header.jsx'
+import React from "react";
+import Navbar from "../components/Navbar.jsx";
+import Header from "../components/Header.jsx";
+import Footer from "../components/Footer.jsx";
 
 const Home = () => {
   return (
-    <div className='flex flex-col items-center justify-center min-h-screen bg-[url("/bgimg.png)] bg-cover bg-center'>
-      <Navber/>
-      <Header/>
-      
+    <div className="min-h-screen flex flex-col mithaq-grid-bg">
+      <Navbar />
+      <main className="flex-1 flex flex-col">
+        <Header />
+      </main>
+      <Footer />
     </div>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;

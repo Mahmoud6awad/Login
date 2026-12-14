@@ -1,7 +1,7 @@
 {
   "name": "back-end-server",
   "version": "1.0.0",
-  "main": "server.js",
+  "main": "app.js",
   "type": "module",
   "scripts": {
     "dev": "nodemon app.js",
